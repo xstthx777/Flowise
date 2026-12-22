@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="lv" data-lang="lv"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auto Meka — autoserviss Rīgā — demo</title>
+<style>
+:root{--a:#14324f;--acc:#ff7a00;--b:#f3f5f8;--t:#1b1d21}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--t)}
+html[data-lang=lv] [data-ru],html[data-lang=ru] [data-lv]{display:none}
+.demo{background:#ffe08a;text-align:center;font-size:13px;padding:6px 10px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:10px 18px;background:var(--a);color:#fff}
+.top b{font-size:18px}.lang button{background:none;border:1px solid #fff6;color:#fff;border-radius:6px;padding:4px 9px;cursor:pointer}
+.lang button.on{background:#fff;color:var(--a)}
+header{background:linear-gradient(160deg,var(--a),#0b1d30);color:#fff;padding:34px 20px 40px;text-align:center}
+header h1{margin:0 0 6px;font-size:clamp(26px,6vw,42px)}header p{margin:0;opacity:.8;font-size:15px}
+.stars{margin:14px auto 0;display:inline-block;background:#ffffff1a;padding:6px 14px;border-radius:20px;font-weight:600}
+.cta{display:grid;gap:10px;max-width:420px;margin:22px auto 0}
+.btn{display:block;padding:15px;border-radius:10px;text-decoration:none;font-weight:700;font-size:17px;border:0;cursor:pointer}
+.call{background:#fff;color:var(--a)}.wa{background:#25d366;color:#fff}.fix{background:var(--acc);color:#fff}
+.busy{margin:16px auto 0;max-width:420px;font-size:14px;background:#ffffff14;border-radius:8px;padding:10px}
+section{padding:34px 20px}section.alt{background:var(--b)}.w{max-width:760px;margin:auto}
+h2{color:var(--a);margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid #cfd8e3;background:#fff;border-radius:22px;padding:9px 14px;font-size:15px;cursor:pointer}
+.chip.on{border-color:var(--acc);background:#fff3e8}
+label{display:block;margin:14px 0 4px;font-weight:600;font-size:14px}
+input,textarea{width:100%;padding:12px;border:1px solid #cfd8e3;border-radius:8px;font:inherit}
+.preview{display:none;margin-top:16px;background:#e7f8ee;border-left:4px solid #25d366;padding:14px;border-radius:6px;white-space:pre-wrap}
+.note{font-size:13px;color:#777;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden}
+td{padding:12px;border-bottom:1px solid #e6ebf1}td.p{text-align:right;font-weight:700;white-space:nowrap}
+ul.s{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;padding:0;list-style:none;margin:0}
+ul.s li{background:#fff;border:1px solid #dde3ea;border-radius:8px;padding:13px}
+blockquote{background:#fff;border-left:4px solid var(--a);margin:0 0 12px;padding:12px 16px;border-radius:4px}
+cite{display:block;font-size:13px;color:#666;margin-top:6px;font-style:normal}
+iframe{width:100%;height:300px;border:0;border-radius:8px}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:8px;background:#fff;box-shadow:0 -2px 10px #0002}
+.sticky a{flex:1;text-align:center;padding:12px;font-size:15px}
+@media(min-width:800px){.sticky{display:none}}
+footer{text-align:center;font-size:13px;color:#777;padding:20px 20px 90px}
+</style></head><body>
+<div class="demo"><span data-lv>DEMO — melnraksts no publiskiem datiem, nav uzņēmuma oficiālā lapa. Ziņas netiek sūtītas servisam.</span><span data-ru>ДЕМО — черновик из публичных данных, не официальный сайт компании. Сообщения сервису не отправляются.</span></div>
+<div class="top"><b>Auto Meka</b><div class="lang"><button data-set="lv">LV</button> <button data-set="ru">RU</button></div></div>
+<header>
+<h1><span data-lv>Autoserviss Rīgā</span><span data-ru>Автосервис в Риге</span></h1>
+<p><span data-lv>Auto remonts un apkope · Vienības gat. 20b, Rīga, LV-1004</span><span data-ru>Ремонт и обслуживание авто · Vienības gat. 20b, Rīga, LV-1004</span></p>
+<div class="stars">★ 4.8 · <span data-lv>128 atsauksmes Google</span><span data-ru>128 отзывов в Google</span></div>
+<div class="cta">
+<a class="btn fix" href="#fix"><span data-lv>🔧 Aprakstīt problēmu — 30 sekundes</span><span data-ru>🔧 Описать проблему — 30 секунд</span></a>
+<a class="btn call" href="tel:+37122424863"><span data-lv>📞 Zvanīt</span><span data-ru>📞 Позвонить</span> +371 22424863</a>
+<a class="btn wa" href="#fix"><span data-lv>💬 Rakstīt WhatsApp</span><span data-ru>💬 Написать в WhatsApp</span></a>
+</div>
+<div class="busy"><span data-lv>Neatbildam? Visticamāk esam zem mašīnas. Uzrakstiet — atbildēsim, tiklīdz atbrīvosimies.</span><span data-ru>Не берём трубку? Скорее всего, мы под машиной. Напишите — ответим, как освободимся.</span></div>
+</header>
+
+<section id="fix"><div class="w">
+<h2><span data-lv>Kas notiek ar auto?</span><span data-ru>Что случилось с машиной?</span></h2>
+<div class="chips"><button type="button" class="chip" data-v-lv="Klaudz / troksnis" data-v-ru="Стучит / шумит"><span data-lv>Klaudz / troksnis</span><span data-ru>Стучит / шумит</span></button><button type="button" class="chip" data-v-lv="Deg lampiņa (check engine)" data-v-ru="Горит лампочка (check engine)"><span data-lv>Deg lampiņa (check engine)</span><span data-ru>Горит лампочка (check engine)</span></button><button type="button" class="chip" data-v-lv="Eļļas maiņa / apkope" data-v-ru="Замена масла / ТО"><span data-lv>Eļļas maiņa / apkope</span><span data-ru>Замена масла / ТО</span></button><button type="button" class="chip" data-v-lv="Bremzes" data-v-ru="Тормоза"><span data-lv>Bremzes</span><span data-ru>Тормоза</span></button><button type="button" class="chip" data-v-lv="Tehniskā apskate (CSDD)" data-v-ru="Техосмотр (CSDD)"><span data-lv>Tehniskā apskate (CSDD)</span><span data-ru>Техосмотр (CSDD)</span></button><button type="button" class="chip" data-v-lv="Pārbaude pirms pirkšanas" data-v-ru="Проверка перед покупкой"><span data-lv>Pārbaude pirms pirkšanas</span><span data-ru>Проверка перед покупкой</span></button><button type="button" class="chip" data-v-lv="Cits" data-v-ru="Другое"><span data-lv>Cits</span><span data-ru>Другое</span></button></div>
+<label><span data-lv>Marka, modelis, gads</span><span data-ru>Марка, модель, год</span></label>
+<input id="car" placeholder="Audi A4, 2012">
+<label><span data-lv>Īsi par problēmu (nav obligāti)</span><span data-ru>Коротко о проблеме (необязательно)</span></label>
+<textarea id="desc" rows="2"></textarea>
+<button class="btn wa" style="width:100%;margin-top:14px" id="go"><span data-lv>Sagatavot ziņu WhatsApp</span><span data-ru>Подготовить сообщение в WhatsApp</span></button>
+<div class="preview" id="pv"></div>
+<p class="note"><span data-lv>Demo versijā ziņa tiek tikai parādīta, nevis nosūtīta. Īstajā lapā tā atvērsies servisa WhatsApp ar gatavu tekstu.</span><span data-ru>В демо сообщение только показывается, а не отправляется. На настоящем сайте оно откроется в WhatsApp сервиса с готовым текстом.</span></p>
+</div></section>
+
+<section class="alt"><div class="w">
+<h2><span data-lv>Cenas</span><span data-ru>Цены</span></h2>
+<table><tr><td><span data-lv>Datordiagnostika</span><span data-ru>Компьютерная диагностика</span></td><td class="p"><span data-lv>no ___ €</span><span data-ru>от ___ €</span></td></tr><tr><td><span data-lv>Eļļas maiņa</span><span data-ru>Замена масла</span></td><td class="p"><span data-lv>no ___ €</span><span data-ru>от ___ €</span></td></tr><tr><td><span data-lv>Bremžu kluču maiņa</span><span data-ru>Замена колодок</span></td><td class="p"><span data-lv>no ___ €</span><span data-ru>от ___ €</span></td></tr><tr><td><span data-lv>Sagatavošana tehniskajai apskatei</span><span data-ru>Подготовка к техосмотру</span></td><td class="p"><span data-lv>no ___ €</span><span data-ru>от ___ €</span></td></tr></table>
+<p class="note"><span data-lv>Cenas šeit ieliks serviss — tas samazina liekos zvanus.</span><span data-ru>Цены сюда впишет сервис — это сокращает лишние звонки.</span></p>
+</div></section>
+
+<section><div class="w">
+<h2><span data-lv>Pakalpojumi</span><span data-ru>Услуги</span></h2><ul class="s"><li><span data-lv>Auto pārbaude pirms pirkšanas</span><span data-ru>Проверка авто перед покупкой</span></li><li><span data-lv>Datordiagnostika</span><span data-ru>Компьютерная диагностика</span></li><li><span data-lv>Dzinēja remonts</span><span data-ru>Ремонт двигателя</span></li><li><span data-lv>Palīdzība bez pieraksta</span><span data-ru>Помощь без записи</span></li></ul>
+</div></section>
+
+<section class="alt"><div class="w">
+<h2><span data-lv>Ko saka klienti</span><span data-ru>Что говорят клиенты</span></h2><blockquote>“Braucot cauri, man radās problēma ar automašīnu. Ierados bez pieraksta un tik un tā saņēmu tūlītēju palīdzību. Paldies Ričardam!”<cite>— Moritz, Google</cite></blockquote>
+<p class="note"><span data-lv>Atsauksmes no Google (daļa tulkota).</span><span data-ru>Отзывы из Google (часть переведена).</span></p>
+</div></section>
+
+<section><div class="w">
+<h2><span data-lv>Kā atrast</span><span data-ru>Как найти</span></h2>
+<p><b>Vienības gat. 20b, Rīga, LV-1004</b><br><span data-lv>Darba laiks: precizējiet pa tālruni</span><span data-ru>Часы работы: уточняйте по телефону</span><br><a href="https://facebook.com/automekaautoserviss">Facebook</a> · <a href="https://instagram.com/mekaauto">Instagram</a></p>
+<iframe loading="lazy" src="https://maps.google.com/maps?q=Auto%20Meka%2C%20Vien%C4%ABbas%20gat.%2020b%2C%20R%C4%ABga%2C%20LV-1004&output=embed"></iframe>
+<p class="note"><span data-lv>Vieta foto: iebrauktuve, darbnīca, darbi pirms/pēc.</span><span data-ru>Место для фото: въезд, мастерская, работы до/после.</span></p>
+</div></section>
+
+<footer>Auto Meka · demo</footer>
+<div class="sticky"><a class="btn call" style="border:1px solid #cfd8e3" href="tel:+37122424863"><span data-lv>📞 Zvanīt</span><span data-ru>📞 Звонить</span></a><a class="btn fix" href="#fix"><span data-lv>🔧 Problēma</span><span data-ru>🔧 Проблема</span></a></div>
+<script>
+const H=document.documentElement;
+function setL(l){H.dataset.lang=l;H.lang=l;document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.set==l))}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setL(b.dataset.set));setL(H.dataset.lang);
+const chips=[...document.querySelectorAll('.chip')];chips.forEach(c=>c.onclick=()=>c.classList.toggle('on'));
+document.getElementById('go').onclick=()=>{
+ const l=H.dataset.lang,ru=l=='ru';
+ const p=chips.filter(c=>c.classList.contains('on')).map(c=>c.dataset['v'+(ru?'Ru':'Lv')]).join(', ');
+ const car=document.getElementById('car').value.trim(),d=document.getElementById('desc').value.trim();
+ let m=(ru?'Здравствуйте! ':'Labdien! ')+(car?car+'. ':'')+(p?p+'. ':'')+(d?d+'. ':'')+(ru?'Когда можно приехать?':'Kad varu atbraukt?')+(ru?' (с сайта)':' (no mājaslapas)');
+ const pv=document.getElementById('pv');pv.style.display='block';
+ pv.textContent=(ru?'Сервис получит в WhatsApp:\n\n':'Serviss saņems WhatsApp:\n\n')+m;
+};
+</script>
+</body></html>
