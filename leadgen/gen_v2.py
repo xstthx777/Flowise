@@ -33,6 +33,13 @@ LEADS = [
                  ("Igors visu paveica ļoti labi. Iesaku ikvienam, kam patīk savs BMW.", "Anza"),
                  ("Ļoti apzinīgs un prasmīgs mehāniķis. Pateicos Igoram un Vladimiram.", "Mihails")],
          social=[]),
+    dict(slug="eskada", name='Eskada-Serviss', lang="lv", rating=4.6, reviews=253,
+         address="Jūrmalas gatve 33, Rīga, LV-1067", phone="+37129485328",
+         brand_focus=None,
+         services=[("Auto remonts", "Ремонт авто"), ("Eļļas maiņa", "Замена масла"),
+                   ("Riepas un riepu maiņa", "Шины и шиномонтаж"), ("Auto tūnings", "Тюнинг авто")],
+         quotes=[],
+         social=[]),
 ]
 
 PROBLEMS = [("Klaudz / troksnis", "Стучит / шумит"), ("Deg lampiņa (check engine)", "Горит лампочка (check engine)"),
@@ -51,7 +58,7 @@ def page(L):
     chips = "".join(f'<button type="button" class="chip" data-v-lv="{e(a)}" data-v-ru="{e(b)}">{t(a,b)}</button>' for a, b in PROBLEMS)
     services = "".join(f"<li>{t(a,b)}</li>" for a, b in L["services"])
     prices = "".join(f'<tr><td>{t(a,b)}</td><td class="p">{t("no ___ €","от ___ €")}</td></tr>' for a, b in PRICE_ROWS)
-    quotes = "".join(f'<blockquote>“{e(q)}”<cite>— {e(n)}, Google</cite></blockquote>' for q, n in L["quotes"])
+    quotes = "".join(f'<blockquote>“{e(q)}”<cite>— {e(n)}, Google</cite></blockquote>' for q, n in L["quotes"]) or f'<p class="muted">{t("Šeit būs jūsu Google atsauksmes (ar klientu atļauju).","Здесь будут ваши отзывы из Google (с разрешения клиентов).")}</p>'
     social = " · ".join(f'<a href="{e(u)}">{e(n)}</a>' for n, u in L["social"])
     mapq = urllib.parse.quote(f'{L["name"]}, {L["address"]}')
     pp = L["phone"][4:]
